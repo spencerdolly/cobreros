@@ -1,0 +1,34 @@
+# Secrets & certificates
+cert.pem
+key.pem
+*.pem
+
+# Database & data
+*.db
+backups/
+exports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Label photos (test images)
+*.jpg
+
+# data & secrets (never commit)
+*.db
+*.sqlite*
+*.pem
+*.log
+backups/
+exports/
+logs/
+sync_config.json
+feedback.json
+__pycache__/

@@ -1,0 +1,7 @@
+flask
+openpyxl
+waitress
+opencv-python-headless
+zxing-cpp
+pyzbar
+easyocr

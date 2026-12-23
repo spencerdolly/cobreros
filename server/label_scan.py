@@ -22,9 +22,9 @@ OCR_BARCODE_RE = re.compile(r'C[ABO0][O0]\d{4,6}\d?[-–]?\d{2,5}', re.IGNORECAS
 
 # Known colours
 KNOWN_COLOURS = [
-    'Alpine', 'Artisan Grey', 'Aurora', 'Cascade', 'Coast',
-    'Meridian', 'Monsoon', 'Oceana', 'Ridge', 'Slate',
-    'Storm', 'Summit', 'Tundra', 'Whistler Gold', 'Whistler',
+    'Alpine', 'Pebble', 'Aurora', 'Cascade', 'Harbour',
+    'Meridian', 'Monsoon', 'Lagoon', 'Crest', 'Slate',
+    'Thunder', 'Summit', 'Tundra', 'Timber Gold', 'Timber',
 ]
 KNOWN_COLOURS_UPPER = {c.upper(): c for c in KNOWN_COLOURS}
 
@@ -227,7 +227,7 @@ def extract_barcode_from_ocr(ocr_results):
 def extract_colour_from_ocr(ocr_results):
     """Find colour name in OCR results."""
     all_text_upper = ' '.join(text for text, _ in ocr_results).upper()
-    # Check each known colour (longest first for "Whistler Gold" before "Whistler")
+    # Check each known colour (longest first for "Timber Gold" before "Timber")
     for colour_upper, colour in sorted(KNOWN_COLOURS_UPPER.items(), key=lambda x: len(x[0]), reverse=True):
         if colour_upper in all_text_upper:
             return colour

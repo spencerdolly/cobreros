@@ -1,5 +1,5 @@
 /* =============================================
-   Barcode Scanner — Code 128 / Acme barcodes
+   Barcode Scanner — Code 128 barcodes
    Parses: CB0023551-0482
      CB    = Line 2 (CA = Line 1)
      00235 = Lot number (first 5 after prefix)

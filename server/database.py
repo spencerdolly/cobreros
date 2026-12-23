@@ -125,9 +125,9 @@ SEED_OPERATORS = [
 ]
 
 SEED_COLOURS = [
-    'Alpine', 'Artisan Grey', 'Aurora', 'Cascade', 'Coast',
-    'Meridian', 'Monsoon', 'Oceana', 'Ridge', 'Slate',
-    'Storm', 'Summit', 'Tundra', 'Whistler', 'Whistler Gold',
+    'Alpine', 'Pebble', 'Aurora', 'Cascade', 'Harbour',
+    'Meridian', 'Monsoon', 'Lagoon', 'Crest', 'Slate',
+    'Thunder', 'Summit', 'Tundra', 'Timber', 'Timber Gold',
 ]
 
 

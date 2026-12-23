@@ -1,4 +1,4 @@
-"""COBREROS — Repair Logging System for Acme"""
+"""COBREROS: repair logging system"""
 import sys
 import os
 import json

@@ -173,12 +173,12 @@ const LabelParser = {
     // Fuzzy match: look for any known colour name in OCR text (case-insensitive)
     _fuzzyMatchColour(text) {
         const KNOWN = [
-            'Alpine', 'Artisan Grey', 'Aurora', 'Cascade', 'Coast',
-            'Meridian', 'Monsoon', 'Oceana', 'Ridge', 'Slate',
-            'Storm', 'Summit', 'Tundra', 'Whistler Gold', 'Whistler',
+            'Alpine', 'Pebble', 'Aurora', 'Cascade', 'Harbour',
+            'Meridian', 'Monsoon', 'Lagoon', 'Crest', 'Slate',
+            'Thunder', 'Summit', 'Tundra', 'Timber Gold', 'Timber',
         ];
         const upper = text.toUpperCase();
-        // Check longest names first to match "Whistler Gold" before "Whistler"
+        // Check longest names first to match "Timber Gold" before "Timber"
         const sorted = [...KNOWN].sort((a, b) => b.length - a.length);
         for (const name of sorted) {
             if (upper.includes(name.toUpperCase())) {
